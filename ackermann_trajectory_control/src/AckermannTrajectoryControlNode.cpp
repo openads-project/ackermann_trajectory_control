@@ -262,8 +262,8 @@ void AckermannTrajectoryControl::setup() {
 
   // initialize the cyclic vehicle-control timer; the callback VehicleCtrlCycle will be called wrt. the defined control frequency
   last_cycle_time_ = now();
-  vhcl_ctrl_timer_ = create_wall_timer(std::chrono::duration<double>(1.0 / control_frequency_),
-                                       std::bind(&AckermannTrajectoryControl::VehicleCtrlCycle, this), control_callback_group_);
+  vhcl_ctrl_timer_ = create_timer(std::chrono::duration<double>(1.0 / control_frequency_),
+                                  std::bind(&AckermannTrajectoryControl::VehicleCtrlCycle, this), control_callback_group_);
 
   parameters_callback_ = this->add_on_set_parameters_callback(
       std::bind(&AckermannTrajectoryControl::parametersCallback, this, std::placeholders::_1));
