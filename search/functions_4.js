@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['inputsanitycheck_0',['InputSanityCheck',['../classAckermannTrajectoryControl.html#ae81d7e0c5a0864908ede43e078023bdf',1,'AckermannTrajectoryControl']]]
+  ['feedforwardkapparate_0',['FeedForwardKappaRate',['../classAckermannTrajectoryControl.html#abd6a3eaa54038f2042534e964b3bf68e',1,'AckermannTrajectoryControl']]]
 ];

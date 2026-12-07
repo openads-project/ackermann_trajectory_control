@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['updatekappafromstate_0',['UpdateKappaFromState',['../classAckermannTrajectoryControl.html#aaed97e1378fdd83d695a8a2ab34f6254',1,'AckermannTrajectoryControl']]],
-  ['updatelaterallimitsfromvelocity_1',['UpdateLateralLimitsFromVelocity',['../classAckermannTrajectoryControl.html#a9143a4508a7b4c5102010c2e0ba0ba15',1,'AckermannTrajectoryControl']]],
-  ['updatelonfromstate_2',['UpdateLonFromState',['../classAckermannTrajectoryControl.html#aa6aec394f3b4115f2fb9ca6cb3ce0529',1,'AckermannTrajectoryControl']]]
+  ['trajectorycallback_0',['TrajectoryCallback',['../classAckermannTrajectoryControl.html#a2eaa3fbeb5aaeb629b1f87a9401089b0',1,'AckermannTrajectoryControl']]],
+  ['trjdataproc_1',['TrjDataProc',['../classAckermannTrajectoryControl.html#adf696c5ae73b7e5d018388f37247ff46',1,'AckermannTrajectoryControl']]]
 ];

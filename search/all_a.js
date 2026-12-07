@@ -18,7 +18,7 @@ var searchData=
   ['latest_5ftrajectory_5fsequence_5f_15',['latest_trajectory_sequence_',['../classAckermannTrajectoryControl.html#a5e3ea0463e4ab65941891cc756216dfa',1,'AckermannTrajectoryControl']]],
   ['latest_5fvehicle_5fstate_5f_16',['latest_vehicle_state_',['../classAckermannTrajectoryControl.html#addf770135c2351f9d2c1f652b63b43b5',1,'AckermannTrajectoryControl']]],
   ['licensing_17',['⚖️ Licensing',['../index.html#autotoc_md7',1,'']]],
-  ['limitkappa_18',['LimitKappa',['../classAckermannTrajectoryControl.html#ac718ec61d0636695793a3ae723d52e1f',1,'AckermannTrajectoryControl']]],
+  ['limitkappa_18',['LimitKappa',['../classAckermannTrajectoryControl.html#a8bbcd44ca493f09c337d8f0aac904815',1,'AckermannTrajectoryControl']]],
   ['linearinterpolation_19',['LinearInterpolation',['../classAckermannTrajectoryControl.html#aea1490279c14feda591fae30af648f6f',1,'AckermannTrajectoryControl']]],
   ['loadlaterallimitscsv_20',['LoadLateralLimitsCsv',['../classAckermannTrajectoryControl.html#a97f10d889d6c90a59dd58c24704c8b73',1,'AckermannTrajectoryControl']]],
   ['lon_5factive_5fsub_5f_21',['lon_active_sub_',['../classAckermannTrajectoryControl.html#ad38a7e065bae011989426e259d9039e7',1,'AckermannTrajectoryControl']]],

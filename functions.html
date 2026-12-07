@@ -28,7 +28,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">ackermann_trajectory_control<span id="projectnumber">&#160;v1.5.3</span>
+   <div id="projectname">ackermann_trajectory_control<span id="projectnumber">&#160;v1.6.0</span>
    </div>
   </td>
  </tr>
@@ -128,6 +128,7 @@ $(function(){initNavTree('functions.html',''); initResizable(true); });
 
 <h3><a id="index_d" name="index_d"></a>- d -</h3><ul>
 <li>declareAndLoadParameter()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a448e0bc85f210eb8ddd56e372bce1cf1">AckermannTrajectoryControl</a></li>
+<li>delta_rate_tgt_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a3d29ea692d398c8f56a7f3cb92130bd2">AckermannTrajectoryControl</a></li>
 <li>delta_tgt_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a7331f1e9f4bd1fbcd1c11d828ac7dc5f">AckermannTrajectoryControl</a></li>
 <li>dpsi_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#aec7877beda50ea0e43885603db8f8488">AckermannTrajectoryControl</a></li>
 <li>dpsi_d_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#adfcb86f1cb0e9bde1b8ca24ec4240da6">AckermannTrajectoryControl</a></li>
@@ -150,6 +151,7 @@ $(function(){initNavTree('functions.html',''); initResizable(true); });
 <h3><a id="index_f" name="index_f"></a>- f -</h3><ul>
 <li>feed_forward_gain_acceleration_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#abed091bca7be3b10e4ee8dbccf1857bc">AckermannTrajectoryControl</a></li>
 <li>feed_forward_gain_steering_angle_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a5e02d5cd67367d1d56519452d303d856">AckermannTrajectoryControl</a></li>
+<li>FeedForwardKappaRate()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#abd6a3eaa54038f2042534e964b3bf68e">AckermannTrajectoryControl</a></li>
 <li>fixed_over_time_frame_id_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#abe1a737ab432d88476db9591b0f30cd0">AckermannTrajectoryControl</a></li>
 </ul>
 
@@ -198,7 +200,7 @@ $(function(){initNavTree('functions.html',''); initResizable(true); });
 <li>latest_subscribed_trajectory_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#af2fe7b19bea59f1961c3237fe4646f74">AckermannTrajectoryControl</a></li>
 <li>latest_trajectory_sequence_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a5e3ea0463e4ab65941891cc756216dfa">AckermannTrajectoryControl</a></li>
 <li>latest_vehicle_state_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#addf770135c2351f9d2c1f652b63b43b5">AckermannTrajectoryControl</a></li>
-<li>LimitKappa()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#ac718ec61d0636695793a3ae723d52e1f">AckermannTrajectoryControl</a></li>
+<li>LimitKappa()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a8bbcd44ca493f09c337d8f0aac904815">AckermannTrajectoryControl</a></li>
 <li>LinearInterpolation()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#aea1490279c14feda591fae30af648f6f">AckermannTrajectoryControl</a></li>
 <li>LoadLateralLimitsCsv()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a97f10d889d6c90a59dd58c24704c8b73">AckermannTrajectoryControl</a></li>
 <li>lon_active_sub_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#ad38a7e065bae011989426e259d9039e7">AckermannTrajectoryControl</a></li>
@@ -252,7 +254,9 @@ $(function(){initNavTree('functions.html',''); initResizable(true); });
 <li>SetParameters()&#160;:&#160;<a class="el" href="classPID.html#a22dae193941f0f0bc1d49af48159ae6a">PID</a></li>
 <li>setup()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a6a52cd139ea9dc5f951f9d93a3e94dfa">AckermannTrajectoryControl</a></li>
 <li>speed&#160;:&#160;<a class="el" href="structAckermannTrajectoryControl_1_1LongitudinalCommand.html#a134054566cd07b6cc44817754781aeb7">AckermannTrajectoryControl::LongitudinalCommand</a></li>
-<li>standstill_request_acceleration_gain_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a3aea533a56c07625b65b952b0efaeced">AckermannTrajectoryControl</a></li>
+<li>standstill_request_acceleration_&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a7cf242659c77ea329e1093036eb2d465">AckermannTrajectoryControl</a></li>
+<li>StandstillLateralControl()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#af52542c315e4e64162358ee3f08a3661">AckermannTrajectoryControl</a></li>
+<li>StandstillLongitudinalControl()&#160;:&#160;<a class="el" href="classAckermannTrajectoryControl.html#a9e0d517665ecbb233cfdbb9af662cebf">AckermannTrajectoryControl</a></li>
 <li>steering_angle&#160;:&#160;<a class="el" href="structAckermannTrajectoryControl_1_1SteeringCommand.html#acd74b420a9d03ec6577ee042381324ac">AckermannTrajectoryControl::SteeringCommand</a></li>
 <li>steering_angle_rate&#160;:&#160;<a class="el" href="structAckermannTrajectoryControl_1_1SteeringCommand.html#a9ae35f45aa09e02cef7ed88cb1f5e2a3">AckermannTrajectoryControl::SteeringCommand</a></li>
 </ul>

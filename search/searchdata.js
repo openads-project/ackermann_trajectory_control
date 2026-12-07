@@ -3,7 +3,7 @@ var indexSectionsWithContent =
   0: "abcdefgijklmopqrstuvwy~⚖💻📝🙏🚀",
   1: "acilps",
   2: "apr",
-  3: "abcdilmprstuv~",
+  3: "abcdfilmprstuv~",
   4: "acdfgijklmopstuvwy",
   5: "a"
 };
