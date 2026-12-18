@@ -299,6 +299,7 @@ void AckermannTrajectoryControl::LonActiveCallback(const std_msgs::msg::Bool::Co
 }
 
 void AckermannTrajectoryControl::ResetController() {
+  last_command_was_standstill_ = false;
   a_tgt_ = 0.0;
   a_tgt_dv_ = 0.0;
   v_tgt_ = 0.0;
@@ -484,6 +485,7 @@ void AckermannTrajectoryControl::VehicleCtrlCycle() {
     vhcl_ctrl_output_.drive.acceleration = static_cast<float>(longitudinal_command.acceleration);
     vhcl_ctrl_output_.drive.jerk = static_cast<float>(longitudinal_command.jerk);
   }
+  last_command_was_standstill_ = latest_lon_active && tf_trajectory_.standstill;
   vhcl_ctrl_output_.header.stamp = ctrl_time_;
   vehicle_ctrl_pub_->publish(vhcl_ctrl_output_);
 }
@@ -908,9 +910,18 @@ AckermannTrajectoryControl::LongitudinalCommand AckermannTrajectoryControl::Long
   }
 
   // calculate jerk with respect to last desired acceleration
+  // starting from standstill, limit jerk based on measured acceleration
+  double previous_acceleration = vhcl_ctrl_output_.drive.acceleration;
+  if (last_command_was_standstill_ && previous_acceleration < 0.0 && w_v > 0.0 && a_ctrl > 0.0 &&
+      perception_msgs::object_access::getStandstill(cur_vehicle_state_)) {
+    const double ego_acceleration = perception_msgs::object_access::getAccLon(cur_vehicle_state_);
+    if (std::isfinite(ego_acceleration)) {
+      previous_acceleration = std::clamp(ego_acceleration, previous_acceleration, 0.0);
+    }
+  }
   double jerk = 0.0;
   if (dt > 0.0) {
-    jerk = (a_ctrl - vhcl_ctrl_output_.drive.acceleration) / dt;
+    jerk = (a_ctrl - previous_acceleration) / dt;
   }
   if (fabs(jerk) > lon_max_jerk_ && dt > 0.0) {
     if (jerk >= 0.0) {
@@ -918,7 +929,7 @@ AckermannTrajectoryControl::LongitudinalCommand AckermannTrajectoryControl::Long
     } else {
       jerk = -lon_max_jerk_;
     }
-    a_ctrl = vhcl_ctrl_output_.drive.acceleration + jerk * dt;
+    a_ctrl = previous_acceleration + jerk * dt;
     RCLCPP_WARN_STREAM(get_logger(), "Longitudinal jerk limited!");
   }
   if (a_ctrl != a_unsat) {
