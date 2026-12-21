@@ -61,6 +61,7 @@ var classAckermannTrajectoryControl =
     [ "fixed_over_time_frame_id_", "classAckermannTrajectoryControl.html#abe1a737ab432d88476db9591b0f30cd0", null ],
     [ "gain_scheduling_velocity_lookup_", "classAckermannTrajectoryControl.html#ae3d4d2c4278796afea1e03fdade775eb", null ],
     [ "input_mutex_", "classAckermannTrajectoryControl.html#aad15b1b750967a3f685a960a9b8be2db", null ],
+    [ "last_command_was_standstill_", "classAckermannTrajectoryControl.html#a207bcbeba4b93dea305d7cde11244708", null ],
     [ "last_cycle_time_", "classAckermannTrajectoryControl.html#a1e94a42c1e1f15b2baafe71ba0ed0755", null ],
     [ "last_kappa_", "classAckermannTrajectoryControl.html#a6711df91133caac41cddf70858b3ab7a", null ],
     [ "last_kappa_rate_", "classAckermannTrajectoryControl.html#a9d3f7ab40596759e816ae0ad8b8d9232", null ],
