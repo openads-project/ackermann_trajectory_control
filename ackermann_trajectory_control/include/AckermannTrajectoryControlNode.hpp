@@ -450,5 +450,6 @@ class AckermannTrajectoryControl : public rclcpp::Node {
 
   /// Other internal state variables
   double standstill_request_acceleration_ = -4.5;
+  bool last_command_was_standstill_ = false;
 
 };  // Class AckermannTrajectoryControl
